@@ -7,7 +7,7 @@ Tel son nom l'indique, Scopa balaie, transforme et traite des fichiers en gros v
 ## How ?
 
 
-## Vue générale de l'automatisation
+## Overview of the Scopa Solution
 Le graphique ci-dessous représente le processus d'acquisition de données des données et leurs acheminement jusque dans une base de données relationnelle où les données peuvent être consultées rapidement.
 
 ![Overview of Scopa Project](https://github.com/decapent/Scopa/blob/master/Artifacts/scopa-overview.png)
