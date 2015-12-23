@@ -1,3 +1,8 @@
-Welcome to the Scopa wiki!
+# Bienvenue sur le Wiki du projet Scopa!
+Initiative d'automatisation d'une solution Big Data utilisant HDInsight sous Azure.
 
-Here be wiki entries
+## Pourquoi ?
+
+##  Quoi ?
+
+## Comment ?
