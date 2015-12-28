@@ -7,7 +7,7 @@ Tel son nom l'indique, Scopa balaie, transforme et traite des fichiers hétéroc
 ## How ?
 Ces données subissent une première phase d'analyse permettant de les acheminer dans une base de données relationnelle où un analyste d'affaire peut travailler et leurs donner un sens sous forme de tableau de bord. L'automatisation est réalisée grâce au langage PowerShell.
 
-### Overview of the Scopa Solution
+### La solution proposée
 Le graphique ci-dessous représente le processus d'acquisition de donnée et comment cette information est acheminée jusque dans une base de données relationnelle. 
 
 ![Overview of Scopa Project](https://github.com/decapent/Scopa/blob/master/Artifacts/scopa-overview.png)
