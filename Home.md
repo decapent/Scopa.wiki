@@ -5,3 +5,4 @@
 
 ## Plan du wiki
 * [La vision](https://github.com/decapent/Scopa/wiki/Vision)
+* [Déploiement de la solution](https://github.com/decapent/Scopa/wiki/D%C3%A9ploiement-de-la-solution)
