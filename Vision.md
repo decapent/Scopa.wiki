@@ -1,5 +1,5 @@
 ## Why ?
-Le monde est d'information et les systèmes informatiques génèrent beaucoup de fichiers. La plupart de ces fichiers contiennent de l'information qui, une fois traitée, à une réèlle valeur d'entreprise. Ces derniers sont, pour la plupart, laissés de côté et ne sont jamais consummés afin d'en tirer une intelligence d'affaire.
+Le monde est d'information et les systèmes informatiques génèrent beaucoup de fichiers. La plupart de ces fichiers contiennent de l'information qui, une fois traitée, à une réèlle valeur d'entreprise. Ces derniers sont, pour la plupart, laissés de côté et ne sont jamais consummés afin d'en tirer de l'intelligence d'affaire.
 
 ##  What ?
 Tel son nom l'indique, Scopa balaie, transforme et traite des fichiers hétéroclites en gros volume. Il s'agit d'une initiative d'automatisation mettant de l'avant les outils fournis par Azure, notamment HDInsight.
